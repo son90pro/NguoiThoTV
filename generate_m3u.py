@@ -15,14 +15,17 @@ USER_AGENT = os.getenv(
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
 )
 
-# Bật/tắt hiển thị tỷ số khi live (1 = bật, 0 = tắt)
+# Mặc định +7 (giờ VN). Nếu app của bạn tự +7 nữa thì đổi TZ_OFFSET_HOURS="0"
+TZ_OFFSET_HOURS = float(os.getenv("TZ_OFFSET_HOURS", "7"))
 SHOW_LIVE_SCORE = os.getenv("SHOW_LIVE_SCORE", "1") == "1"
+
+# 1 = bỏ qua link có query token tạm (wsSession / token / expires), 0 = giữ nguyên
+SKIP_TOKENIZED_STREAMS = os.getenv("SKIP_TOKENIZED_STREAMS", "0") == "1"
 
 FINISHED_STATUSES = {
     "ft", "aet", "pen", "finished", "ended", "closed",
     "canc", "cancelled", "pst", "postponed", "abd", "abandoned", "awd", "wo",
 }
-
 LIVE_STATUSES = {"live", "1h", "2h", "ht", "et", "p", "inplay"}
 
 SPORT_MAP = {
@@ -76,13 +79,13 @@ def fetch_matches_for_type(match_type: str | None) -> list[dict]:
     return results
 
 
-def format_vn_time(iso_str: str | None) -> str:
+def format_time(iso_str: str | None) -> str:
     if not iso_str:
         return ""
     try:
         dt = datetime.fromisoformat(iso_str.replace("Z", "+00:00"))
-        vn_dt = dt.astimezone(timezone(timedelta(hours=7)))
-        return vn_dt.strftime("%H:%M %d/%m")
+        target_dt = dt.astimezone(timezone(timedelta(hours=TZ_OFFSET_HOURS)))
+        return target_dt.strftime("%H:%M %d/%m")
     except ValueError:
         return ""
 
@@ -97,6 +100,11 @@ def pick_blvs(match: dict) -> list[dict]:
         if isinstance(arr, list) and arr:
             return arr
     return []
+
+
+def is_tokenized_url(url: str) -> bool:
+    low = url.lower()
+    return any(k in low for k in ("wssession=", "wsipsercert=", "token=", "expires=", "sig="))
 
 
 def build_combined_m3u(matches: list[dict]) -> str:
@@ -139,7 +147,7 @@ def build_combined_m3u(matches: list[dict]) -> str:
             or ""
         )
 
-        vn_time = format_vn_time(match.get("matchTime"))
+        vn_time = format_time(match.get("matchTime"))
         live_dot = "🔴 " if is_live else ""
         hot_icon = " 🔥" if is_hot else ""
 
@@ -158,6 +166,8 @@ def build_combined_m3u(matches: list[dict]) -> str:
             for st_item in streams:
                 url = (st_item.get("url") or "").strip()
                 if not url or url in seen_urls:
+                    continue
+                if SKIP_TOKENIZED_STREAMS and is_tokenized_url(url):
                     continue
                 seen_urls.add(url)
 
@@ -194,7 +204,7 @@ def main() -> None:
     content = build_combined_m3u(list(dedup.values()))
     out_file = out_dir / "nguoitho.m3u"
     out_file.write_text(content, encoding="utf-8")
-    print(f"[OK] Wrote {out_file} from {len(dedup)} unique matches")
+    print(f"[OK] Wrote {out_file} from {len(dedup)} unique matches (TZ_OFFSET_HOURS={TZ_OFFSET_HOURS})")
 
 
 if __name__ == "__main__":
