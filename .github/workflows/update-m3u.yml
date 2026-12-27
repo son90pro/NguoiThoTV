@@ -2,8 +2,8 @@ name: Update NguoiTho M3U
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # Cập nhật mỗi 15 phút (UTC)
-  workflow_dispatch:          # Chạy thủ công trên GitHub Actions
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -25,7 +25,7 @@ jobs:
           MATCH_DOMAIN: nguoitho
           STREAM_REFERER: https://ctv12.nguoithotv.org/
           SHOW_LIVE_SCORE: "1"
-        run: python scripts/generate_m3u.py
+        run: python generate_m3u.py
 
       - name: Commit and push if changed
         run: |
