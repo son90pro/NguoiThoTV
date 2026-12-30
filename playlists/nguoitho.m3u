@@ -1,122 +1,50 @@
 #EXTM3U
 #PLAYLIST:Người Thọ TV - Bóng Đá & Bóng Chuyền
-#EXTINF:-1 tvg-id="1632146" tvg-name="Brisbane Roar FC W vs Perth Glory FC W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133804_7b530b93.png" group-title="BÓNG ĐÁ",🔴 12:50 30/12 ⚽ 🔥 [0-0] Brisbane Roar FC W vs Perth Glory FC W (BLV Chuối Tây HD1)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-#EXTINF:-1 tvg-id="1632146" tvg-name="Brisbane Roar FC W vs Perth Glory FC W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133804_7b530b93.png" group-title="BÓNG ĐÁ",🔴 12:50 30/12 ⚽ 🔥 [0-0] Brisbane Roar FC W vs Perth Glory FC W (BLV Chuối Tây HD2)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1632146" tvg-name="Brisbane Roar FC W vs Perth Glory FC W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133804_7b530b93.png" group-title="BÓNG ĐÁ",🔴 12:50 30/12 ⚽ 🔥 [0-0] Brisbane Roar FC W vs Perth Glory FC W (BLV Chuối Tây FHD)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1649472" tvg-name="Ayutthaya PK vs Ratchaburi" tvg-logo="https://media.api-sports.io/football/teams/28681.png" group-title="BÓNG ĐÁ",15:00 30/12 ⚽ 🔥 Ayutthaya PK vs Ratchaburi (BLV Chuối Lửa HD1)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1649472" tvg-name="Ayutthaya PK vs Ratchaburi" tvg-logo="https://media.api-sports.io/football/teams/28681.png" group-title="BÓNG ĐÁ",15:00 30/12 ⚽ 🔥 Ayutthaya PK vs Ratchaburi (BLV Chuối Lửa HD2)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1649472" tvg-name="Ayutthaya PK vs Ratchaburi" tvg-logo="https://media.api-sports.io/football/teams/28681.png" group-title="BÓNG ĐÁ",15:00 30/12 ⚽ 🔥 Ayutthaya PK vs Ratchaburi (BLV Chuối Lửa FHD)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1593731" tvg-name="Brisbane Roar vs Perth Glory" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130442_411732ef.png" group-title="BÓNG ĐÁ",15:40 30/12 ⚽ 🔥 Brisbane Roar vs Perth Glory (BLV Chuối Chao HD1)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="1593731" tvg-name="Brisbane Roar vs Perth Glory" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130442_411732ef.png" group-title="BÓNG ĐÁ",15:40 30/12 ⚽ 🔥 Brisbane Roar vs Perth Glory (BLV Chuối Chao HD2)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1593731" tvg-name="Brisbane Roar vs Perth Glory" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130442_411732ef.png" group-title="BÓNG ĐÁ",15:40 30/12 ⚽ 🔥 Brisbane Roar vs Perth Glory (BLV Chuối Chao FHD)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1598062" tvg-name="Chiangrai United vs Port FC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131731_d975d9b1.png" group-title="BÓNG ĐÁ",18:00 30/12 ⚽ 🔥 Chiangrai United vs Port FC (BLV Chuối Nhỏ HD1)
+#EXTINF:-1 tvg-id="1628091" tvg-name="Al Minaa Basra vs Al Shorta" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142824_d431c6d8.png" group-title="BÓNG ĐÁ",🔴 20:30 30/12 ⚽ [1-1] Al Minaa Basra vs Al Shorta (BLV Chuối Nhỏ HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1598062" tvg-name="Chiangrai United vs Port FC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131731_d975d9b1.png" group-title="BÓNG ĐÁ",18:00 30/12 ⚽ 🔥 Chiangrai United vs Port FC (BLV Chuối Nhỏ HD2)
+#EXTINF:-1 tvg-id="1628091" tvg-name="Al Minaa Basra vs Al Shorta" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142824_d431c6d8.png" group-title="BÓNG ĐÁ",🔴 20:30 30/12 ⚽ [1-1] Al Minaa Basra vs Al Shorta (BLV Chuối Nhỏ HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1598062" tvg-name="Chiangrai United vs Port FC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131731_d975d9b1.png" group-title="BÓNG ĐÁ",18:00 30/12 ⚽ 🔥 Chiangrai United vs Port FC (BLV Chuối Nhỏ FHD)
+#EXTINF:-1 tvg-id="1628091" tvg-name="Al Minaa Basra vs Al Shorta" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142824_d431c6d8.png" group-title="BÓNG ĐÁ",🔴 20:30 30/12 ⚽ [1-1] Al Minaa Basra vs Al Shorta (BLV Chuối Nhỏ FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1598078" tvg-name="Buriram United vs Pathum United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131733_ebcabb99.png" group-title="BÓNG ĐÁ",18:00 30/12 ⚽ 🔥 Buriram United vs Pathum United (BLV Chuối Lá HD1)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
-#EXTINF:-1 tvg-id="1598078" tvg-name="Buriram United vs Pathum United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131733_ebcabb99.png" group-title="BÓNG ĐÁ",18:00 30/12 ⚽ 🔥 Buriram United vs Pathum United (BLV Chuối Lá HD2)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1598078" tvg-name="Buriram United vs Pathum United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131733_ebcabb99.png" group-title="BÓNG ĐÁ",18:00 30/12 ⚽ 🔥 Buriram United vs Pathum United (BLV Chuối Lá FHD)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1604114" tvg-name="Al Saqer vs Hajer" tvg-logo="https://media.api-sports.io/football/teams/27480.png" group-title="BÓNG ĐÁ",19:20 30/12 ⚽ 🔥 Al Saqer vs Hajer (BLV Chuối Kem HD1)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-id="1604114" tvg-name="Al Saqer vs Hajer" tvg-logo="https://media.api-sports.io/football/teams/27480.png" group-title="BÓNG ĐÁ",19:20 30/12 ⚽ 🔥 Al Saqer vs Hajer (BLV Chuối Kem HD2)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1604114" tvg-name="Al Saqer vs Hajer" tvg-logo="https://media.api-sports.io/football/teams/27480.png" group-title="BÓNG ĐÁ",19:20 30/12 ⚽ 🔥 Al Saqer vs Hajer (BLV Chuối Kem FHD)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1649649" tvg-name="Al Buqa'a vs Shabab Al Ordon" tvg-logo="https://media.api-sports.io/football/teams/4530.png" group-title="BÓNG ĐÁ",20:00 30/12 ⚽ 🔥 Al Buqa'a vs Shabab Al Ordon (BLV Chuối Tây HD1)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-#EXTINF:-1 tvg-id="1649649" tvg-name="Al Buqa'a vs Shabab Al Ordon" tvg-logo="https://media.api-sports.io/football/teams/4530.png" group-title="BÓNG ĐÁ",20:00 30/12 ⚽ 🔥 Al Buqa'a vs Shabab Al Ordon (BLV Chuối Tây HD2)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1649649" tvg-name="Al Buqa'a vs Shabab Al Ordon" tvg-logo="https://media.api-sports.io/football/teams/4530.png" group-title="BÓNG ĐÁ",20:00 30/12 ⚽ 🔥 Al Buqa'a vs Shabab Al Ordon (BLV Chuối Tây FHD)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1628091" tvg-name="Al Minaa Basra vs Al Shorta" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142824_d431c6d8.png" group-title="BÓNG ĐÁ",20:30 30/12 ⚽ Al Minaa Basra vs Al Shorta (BLV Chuối Nhỏ HD1)
+#EXTINF:-1 tvg-id="1628092" tvg-name="Naft vs Al Zawra'a" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142826_b273118b.png" group-title="BÓNG ĐÁ",🔴 20:30 30/12 ⚽ [1-1] Naft vs Al Zawra'a (BLV Chuối Nhỏ HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1628091" tvg-name="Al Minaa Basra vs Al Shorta" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142824_d431c6d8.png" group-title="BÓNG ĐÁ",20:30 30/12 ⚽ Al Minaa Basra vs Al Shorta (BLV Chuối Nhỏ HD2)
+#EXTINF:-1 tvg-id="1628092" tvg-name="Naft vs Al Zawra'a" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142826_b273118b.png" group-title="BÓNG ĐÁ",🔴 20:30 30/12 ⚽ [1-1] Naft vs Al Zawra'a (BLV Chuối Nhỏ HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1628091" tvg-name="Al Minaa Basra vs Al Shorta" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142824_d431c6d8.png" group-title="BÓNG ĐÁ",20:30 30/12 ⚽ Al Minaa Basra vs Al Shorta (BLV Chuối Nhỏ FHD)
+#EXTINF:-1 tvg-id="1628092" tvg-name="Naft vs Al Zawra'a" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_142826_b273118b.png" group-title="BÓNG ĐÁ",🔴 20:30 30/12 ⚽ [1-1] Naft vs Al Zawra'a (BLV Chuối Nhỏ FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1604116" tvg-name="Al-Adalah vs Al Zulfi" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134010_2ba0198f.png" group-title="BÓNG ĐÁ",21:40 30/12 ⚽ Al-Adalah vs Al Zulfi (BLV Chuối Lửa HD1)
+#EXTINF:-1 tvg-id="1604116" tvg-name="Al-Adalah vs Al Zulfi" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134010_2ba0198f.png" group-title="BÓNG ĐÁ",🔴 21:40 30/12 ⚽ [0-0] Al-Adalah vs Al Zulfi (BLV Chuối Lửa HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1604116" tvg-name="Al-Adalah vs Al Zulfi" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134010_2ba0198f.png" group-title="BÓNG ĐÁ",21:40 30/12 ⚽ Al-Adalah vs Al Zulfi (BLV Chuối Lửa HD2)
+#EXTINF:-1 tvg-id="1604116" tvg-name="Al-Adalah vs Al Zulfi" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134010_2ba0198f.png" group-title="BÓNG ĐÁ",🔴 21:40 30/12 ⚽ [0-0] Al-Adalah vs Al Zulfi (BLV Chuối Lửa HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1604116" tvg-name="Al-Adalah vs Al Zulfi" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134010_2ba0198f.png" group-title="BÓNG ĐÁ",21:40 30/12 ⚽ Al-Adalah vs Al Zulfi (BLV Chuối Lửa FHD)
+#EXTINF:-1 tvg-id="1604116" tvg-name="Al-Adalah vs Al Zulfi" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134010_2ba0198f.png" group-title="BÓNG ĐÁ",🔴 21:40 30/12 ⚽ [0-0] Al-Adalah vs Al Zulfi (BLV Chuối Lửa FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1643053" tvg-name="Al-Jazira vs Baniyas SC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_9eb709ea.png" group-title="BÓNG ĐÁ",22:45 30/12 ⚽ Al-Jazira vs Baniyas SC (BLV Chuối Chao HD1)
+#EXTINF:-1 tvg-id="1643053" tvg-name="Al-Jazira vs Baniyas SC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_9eb709ea.png" group-title="BÓNG ĐÁ",🔴 22:45 30/12 ⚽ [0-0] Al-Jazira vs Baniyas SC (BLV Chuối Chao HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="1643053" tvg-name="Al-Jazira vs Baniyas SC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_9eb709ea.png" group-title="BÓNG ĐÁ",22:45 30/12 ⚽ Al-Jazira vs Baniyas SC (BLV Chuối Chao HD2)
+#EXTINF:-1 tvg-id="1643053" tvg-name="Al-Jazira vs Baniyas SC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_9eb709ea.png" group-title="BÓNG ĐÁ",🔴 22:45 30/12 ⚽ [0-0] Al-Jazira vs Baniyas SC (BLV Chuối Chao HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1643053" tvg-name="Al-Jazira vs Baniyas SC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_9eb709ea.png" group-title="BÓNG ĐÁ",22:45 30/12 ⚽ Al-Jazira vs Baniyas SC (BLV Chuối Chao FHD)
+#EXTINF:-1 tvg-id="1643053" tvg-name="Al-Jazira vs Baniyas SC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125816_9eb709ea.png" group-title="BÓNG ĐÁ",🔴 22:45 30/12 ⚽ [0-0] Al-Jazira vs Baniyas SC (BLV Chuối Chao FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8
