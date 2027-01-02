@@ -1,182 +1,158 @@
 #EXTM3U
 #PLAYLIST:Người Thọ TV - Bóng Đá & Bóng Chuyền
-#EXTINF:-1 tvg-id="1563373" tvg-name="Burnley vs Sheffield Utd" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130848_b02bcef0.png" group-title="BÓNG ĐÁ",🔴 00:30 02/01 ⚽ 🔥 [2-2] Burnley vs Sheffield Utd (BLV Chuối Nhỏ HD1)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1563373" tvg-name="Burnley vs Sheffield Utd" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130848_b02bcef0.png" group-title="BÓNG ĐÁ",🔴 00:30 02/01 ⚽ 🔥 [2-2] Burnley vs Sheffield Utd (BLV Chuối Nhỏ HD2)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1563373" tvg-name="Burnley vs Sheffield Utd" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130848_b02bcef0.png" group-title="BÓNG ĐÁ",🔴 00:30 02/01 ⚽ 🔥 [2-2] Burnley vs Sheffield Utd (BLV Chuối Nhỏ FHD)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557552" tvg-name="Leeds vs Everton" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130851_9f58f9f7.png" group-title="BÓNG ĐÁ",03:00 02/01 ⚽ 🔥 Leeds vs Everton (BLV Chuối Nhỏ HD1)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1557552" tvg-name="Leeds vs Everton" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130851_9f58f9f7.png" group-title="BÓNG ĐÁ",03:00 02/01 ⚽ 🔥 Leeds vs Everton (BLV Chuối Nhỏ HD2)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1557552" tvg-name="Leeds vs Everton" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130851_9f58f9f7.png" group-title="BÓNG ĐÁ",03:00 02/01 ⚽ 🔥 Leeds vs Everton (BLV Chuối Nhỏ FHD)
-#EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1593735" tvg-name="Wellington Phoenix vs Newcastle Jets" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130439_bf7a95dc.png" group-title="BÓNG ĐÁ",11:00 02/01 ⚽ Wellington Phoenix vs Newcastle Jets (BLV Chuối Kem HD1)
+#EXTINF:-1 tvg-id="1593735" tvg-name="Wellington Phoenix vs Newcastle Jets" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130439_bf7a95dc.png" group-title="BÓNG ĐÁ",11:00 02/01 ⚽ 🔥 Wellington Phoenix vs Newcastle Jets (BLV Chuối Kem HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-id="1593735" tvg-name="Wellington Phoenix vs Newcastle Jets" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130439_bf7a95dc.png" group-title="BÓNG ĐÁ",11:00 02/01 ⚽ Wellington Phoenix vs Newcastle Jets (BLV Chuối Kem HD2)
+#EXTINF:-1 tvg-id="1593735" tvg-name="Wellington Phoenix vs Newcastle Jets" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130439_bf7a95dc.png" group-title="BÓNG ĐÁ",11:00 02/01 ⚽ 🔥 Wellington Phoenix vs Newcastle Jets (BLV Chuối Kem HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1593735" tvg-name="Wellington Phoenix vs Newcastle Jets" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130439_bf7a95dc.png" group-title="BÓNG ĐÁ",11:00 02/01 ⚽ Wellington Phoenix vs Newcastle Jets (BLV Chuối Kem FHD)
+#EXTINF:-1 tvg-id="1593735" tvg-name="Wellington Phoenix vs Newcastle Jets" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130439_bf7a95dc.png" group-title="BÓNG ĐÁ",11:00 02/01 ⚽ 🔥 Wellington Phoenix vs Newcastle Jets (BLV Chuối Kem FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1632149" tvg-name="Sydney FC W vs Brisbane Roar FC W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133801_53d90f93.png" group-title="BÓNG ĐÁ",12:50 02/01 ⚽ Sydney FC W vs Brisbane Roar FC W (BLV Chuối Tây HD1)
+#EXTINF:-1 tvg-id="1632149" tvg-name="Sydney FC W vs Brisbane Roar FC W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133801_53d90f93.png" group-title="BÓNG ĐÁ",12:50 02/01 ⚽ 🔥 Sydney FC W vs Brisbane Roar FC W (BLV Chuối Tây HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-#EXTINF:-1 tvg-id="1632149" tvg-name="Sydney FC W vs Brisbane Roar FC W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133801_53d90f93.png" group-title="BÓNG ĐÁ",12:50 02/01 ⚽ Sydney FC W vs Brisbane Roar FC W (BLV Chuối Tây HD2)
+#EXTINF:-1 tvg-id="1632149" tvg-name="Sydney FC W vs Brisbane Roar FC W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133801_53d90f93.png" group-title="BÓNG ĐÁ",12:50 02/01 ⚽ 🔥 Sydney FC W vs Brisbane Roar FC W (BLV Chuối Tây HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1632149" tvg-name="Sydney FC W vs Brisbane Roar FC W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133801_53d90f93.png" group-title="BÓNG ĐÁ",12:50 02/01 ⚽ Sydney FC W vs Brisbane Roar FC W (BLV Chuối Tây FHD)
+#EXTINF:-1 tvg-id="1632149" tvg-name="Sydney FC W vs Brisbane Roar FC W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133801_53d90f93.png" group-title="BÓNG ĐÁ",12:50 02/01 ⚽ 🔥 Sydney FC W vs Brisbane Roar FC W (BLV Chuối Tây FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1632151" tvg-name="Western Sydney Wanderers W vs Adelaide United W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133804_42cc55f1.png" group-title="BÓNG ĐÁ",14:00 02/01 ⚽ Western Sydney Wanderers W vs Adelaide United W (BLV Chuối Lá HD1)
+#EXTINF:-1 tvg-id="1632151" tvg-name="Western Sydney Wanderers W vs Adelaide United W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133804_42cc55f1.png" group-title="BÓNG ĐÁ",14:00 02/01 ⚽ 🔥 Western Sydney Wanderers W vs Adelaide United W (BLV Chuối Lá HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
-#EXTINF:-1 tvg-id="1632151" tvg-name="Western Sydney Wanderers W vs Adelaide United W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133804_42cc55f1.png" group-title="BÓNG ĐÁ",14:00 02/01 ⚽ Western Sydney Wanderers W vs Adelaide United W (BLV Chuối Lá HD2)
+#EXTINF:-1 tvg-id="1632151" tvg-name="Western Sydney Wanderers W vs Adelaide United W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133804_42cc55f1.png" group-title="BÓNG ĐÁ",14:00 02/01 ⚽ 🔥 Western Sydney Wanderers W vs Adelaide United W (BLV Chuối Lá HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1632151" tvg-name="Western Sydney Wanderers W vs Adelaide United W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133804_42cc55f1.png" group-title="BÓNG ĐÁ",14:00 02/01 ⚽ Western Sydney Wanderers W vs Adelaide United W (BLV Chuối Lá FHD)
+#EXTINF:-1 tvg-id="1632151" tvg-name="Western Sydney Wanderers W vs Adelaide United W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133804_42cc55f1.png" group-title="BÓNG ĐÁ",14:00 02/01 ⚽ 🔥 Western Sydney Wanderers W vs Adelaide United W (BLV Chuối Lá FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1593736" tvg-name="Sydney vs Brisbane Roar" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130440_53d90f93.png" group-title="BÓNG ĐÁ",15:40 02/01 ⚽ Sydney vs Brisbane Roar (BLV Chuối Nhỏ HD1)
+#EXTINF:-1 tvg-id="1593736" tvg-name="Sydney vs Brisbane Roar" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130440_53d90f93.png" group-title="BÓNG ĐÁ",15:40 02/01 ⚽ 🔥 Sydney vs Brisbane Roar (BLV Chuối Nhỏ HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1593736" tvg-name="Sydney vs Brisbane Roar" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130440_53d90f93.png" group-title="BÓNG ĐÁ",15:40 02/01 ⚽ Sydney vs Brisbane Roar (BLV Chuối Nhỏ HD2)
+#EXTINF:-1 tvg-id="1593736" tvg-name="Sydney vs Brisbane Roar" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130440_53d90f93.png" group-title="BÓNG ĐÁ",15:40 02/01 ⚽ 🔥 Sydney vs Brisbane Roar (BLV Chuối Nhỏ HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1593736" tvg-name="Sydney vs Brisbane Roar" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130440_53d90f93.png" group-title="BÓNG ĐÁ",15:40 02/01 ⚽ Sydney vs Brisbane Roar (BLV Chuối Nhỏ FHD)
+#EXTINF:-1 tvg-id="1593736" tvg-name="Sydney vs Brisbane Roar" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130440_53d90f93.png" group-title="BÓNG ĐÁ",15:40 02/01 ⚽ 🔥 Sydney vs Brisbane Roar (BLV Chuối Nhỏ FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1645120" tvg-name="Bắc Ninh vs Văn Hiến" tvg-logo="https://media.api-sports.io/football/teams/26601.png" group-title="BÓNG ĐÁ",18:00 02/01 ⚽ Bắc Ninh vs Văn Hiến (BLV Chuối Chao HD1)
+#EXTINF:-1 tvg-id="1645120" tvg-name="Bắc Ninh vs Văn Hiến" tvg-logo="https://media.api-sports.io/football/teams/26601.png" group-title="BÓNG ĐÁ",18:00 02/01 ⚽ 🔥 Bắc Ninh vs Văn Hiến (BLV Chuối Chao HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="1645120" tvg-name="Bắc Ninh vs Văn Hiến" tvg-logo="https://media.api-sports.io/football/teams/26601.png" group-title="BÓNG ĐÁ",18:00 02/01 ⚽ Bắc Ninh vs Văn Hiến (BLV Chuối Chao HD2)
+#EXTINF:-1 tvg-id="1645120" tvg-name="Bắc Ninh vs Văn Hiến" tvg-logo="https://media.api-sports.io/football/teams/26601.png" group-title="BÓNG ĐÁ",18:00 02/01 ⚽ 🔥 Bắc Ninh vs Văn Hiến (BLV Chuối Chao HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1645120" tvg-name="Bắc Ninh vs Văn Hiến" tvg-logo="https://media.api-sports.io/football/teams/26601.png" group-title="BÓNG ĐÁ",18:00 02/01 ⚽ Bắc Ninh vs Văn Hiến (BLV Chuối Chao FHD)
+#EXTINF:-1 tvg-id="1645120" tvg-name="Bắc Ninh vs Văn Hiến" tvg-logo="https://media.api-sports.io/football/teams/26601.png" group-title="BÓNG ĐÁ",18:00 02/01 ⚽ 🔥 Bắc Ninh vs Văn Hiến (BLV Chuối Chao FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1645123" tvg-name="Nam Dinh vs Xuan Thien Phu Tho" tvg-logo="https://media.chuoichientv.net/media/20251204_035149_f918db1e.png" group-title="BÓNG ĐÁ",18:00 02/01 ⚽ Nam Dinh vs Xuan Thien Phu Tho (BLV Chuối Kem HD1)
+#EXTINF:-1 tvg-id="1645123" tvg-name="Nam Dinh vs Xuan Thien Phu Tho" tvg-logo="https://media.chuoichientv.net/media/20251204_035149_f918db1e.png" group-title="BÓNG ĐÁ",18:00 02/01 ⚽ 🔥 Nam Dinh vs Xuan Thien Phu Tho (BLV Chuối Kem HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-id="1645123" tvg-name="Nam Dinh vs Xuan Thien Phu Tho" tvg-logo="https://media.chuoichientv.net/media/20251204_035149_f918db1e.png" group-title="BÓNG ĐÁ",18:00 02/01 ⚽ Nam Dinh vs Xuan Thien Phu Tho (BLV Chuối Kem HD2)
+#EXTINF:-1 tvg-id="1645123" tvg-name="Nam Dinh vs Xuan Thien Phu Tho" tvg-logo="https://media.chuoichientv.net/media/20251204_035149_f918db1e.png" group-title="BÓNG ĐÁ",18:00 02/01 ⚽ 🔥 Nam Dinh vs Xuan Thien Phu Tho (BLV Chuối Kem HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1645123" tvg-name="Nam Dinh vs Xuan Thien Phu Tho" tvg-logo="https://media.chuoichientv.net/media/20251204_035149_f918db1e.png" group-title="BÓNG ĐÁ",18:00 02/01 ⚽ Nam Dinh vs Xuan Thien Phu Tho (BLV Chuối Kem FHD)
+#EXTINF:-1 tvg-id="1645123" tvg-name="Nam Dinh vs Xuan Thien Phu Tho" tvg-logo="https://media.chuoichientv.net/media/20251204_035149_f918db1e.png" group-title="BÓNG ĐÁ",18:00 02/01 ⚽ 🔥 Nam Dinh vs Xuan Thien Phu Tho (BLV Chuối Kem FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1645125" tvg-name="Song Lam Nghe An vs PVF-CAND" tvg-logo="https://media.chuoichientv.net/media/20250817_040514_e14149ab.png" group-title="BÓNG ĐÁ",18:00 02/01 ⚽ Song Lam Nghe An vs PVF-CAND (BLV Chuối Tây HD1)
+#EXTINF:-1 tvg-id="1645125" tvg-name="Song Lam Nghe An vs PVF-CAND" tvg-logo="https://media.chuoichientv.net/media/20250817_040514_e14149ab.png" group-title="BÓNG ĐÁ",18:00 02/01 ⚽ 🔥 Song Lam Nghe An vs PVF-CAND (BLV Chuối Tây HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8
-#EXTINF:-1 tvg-id="1645125" tvg-name="Song Lam Nghe An vs PVF-CAND" tvg-logo="https://media.chuoichientv.net/media/20250817_040514_e14149ab.png" group-title="BÓNG ĐÁ",18:00 02/01 ⚽ Song Lam Nghe An vs PVF-CAND (BLV Chuối Tây HD2)
+#EXTINF:-1 tvg-id="1645125" tvg-name="Song Lam Nghe An vs PVF-CAND" tvg-logo="https://media.chuoichientv.net/media/20250817_040514_e14149ab.png" group-title="BÓNG ĐÁ",18:00 02/01 ⚽ 🔥 Song Lam Nghe An vs PVF-CAND (BLV Chuối Tây HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1645125" tvg-name="Song Lam Nghe An vs PVF-CAND" tvg-logo="https://media.chuoichientv.net/media/20250817_040514_e14149ab.png" group-title="BÓNG ĐÁ",18:00 02/01 ⚽ Song Lam Nghe An vs PVF-CAND (BLV Chuối Tây FHD)
+#EXTINF:-1 tvg-id="1645125" tvg-name="Song Lam Nghe An vs PVF-CAND" tvg-logo="https://media.chuoichientv.net/media/20250817_040514_e14149ab.png" group-title="BÓNG ĐÁ",18:00 02/01 ⚽ 🔥 Song Lam Nghe An vs PVF-CAND (BLV Chuối Tây FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557550" tvg-name="Brighton vs Manchester United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125550_d9b536ef.png" group-title="BÓNG ĐÁ",19:30 02/01 ⚽ Brighton vs Manchester United (BLV Chuối Nhỏ HD1)
+#EXTINF:-1 tvg-id="1557550" tvg-name="Brighton vs Manchester United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125550_d9b536ef.png" group-title="BÓNG ĐÁ",19:30 02/01 ⚽ 🔥 Brighton vs Manchester United (BLV Chuối Nhỏ HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1557550" tvg-name="Brighton vs Manchester United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125550_d9b536ef.png" group-title="BÓNG ĐÁ",19:30 02/01 ⚽ Brighton vs Manchester United (BLV Chuối Nhỏ HD2)
+#EXTINF:-1 tvg-id="1557550" tvg-name="Brighton vs Manchester United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125550_d9b536ef.png" group-title="BÓNG ĐÁ",19:30 02/01 ⚽ 🔥 Brighton vs Manchester United (BLV Chuối Nhỏ HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8
-#EXTINF:-1 tvg-id="1557550" tvg-name="Brighton vs Manchester United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125550_d9b536ef.png" group-title="BÓNG ĐÁ",19:30 02/01 ⚽ Brighton vs Manchester United (BLV Chuối Nhỏ FHD)
+#EXTINF:-1 tvg-id="1557550" tvg-name="Brighton vs Manchester United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125550_d9b536ef.png" group-title="BÓNG ĐÁ",19:30 02/01 ⚽ 🔥 Brighton vs Manchester United (BLV Chuối Nhỏ FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1570509" tvg-name="Rayo Vallecano vs Atletico Madrid" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125628_9b826173.png" group-title="BÓNG ĐÁ",20:00 02/01 ⚽ Rayo Vallecano vs Atletico Madrid (BLV Chuối Lá HD1)
+#EXTINF:-1 tvg-id="1570509" tvg-name="Rayo Vallecano vs Atletico Madrid" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125628_9b826173.png" group-title="BÓNG ĐÁ",20:00 02/01 ⚽ 🔥 Rayo Vallecano vs Atletico Madrid (BLV Chuối Lá HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8
-#EXTINF:-1 tvg-id="1570509" tvg-name="Rayo Vallecano vs Atletico Madrid" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125628_9b826173.png" group-title="BÓNG ĐÁ",20:00 02/01 ⚽ Rayo Vallecano vs Atletico Madrid (BLV Chuối Lá HD2)
+#EXTINF:-1 tvg-id="1570509" tvg-name="Rayo Vallecano vs Atletico Madrid" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125628_9b826173.png" group-title="BÓNG ĐÁ",20:00 02/01 ⚽ 🔥 Rayo Vallecano vs Atletico Madrid (BLV Chuối Lá HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1570509" tvg-name="Rayo Vallecano vs Atletico Madrid" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125628_9b826173.png" group-title="BÓNG ĐÁ",20:00 02/01 ⚽ Rayo Vallecano vs Atletico Madrid (BLV Chuối Lá FHD)
+#EXTINF:-1 tvg-id="1570509" tvg-name="Rayo Vallecano vs Atletico Madrid" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125628_9b826173.png" group-title="BÓNG ĐÁ",20:00 02/01 ⚽ 🔥 Rayo Vallecano vs Atletico Madrid (BLV Chuối Lá FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1550251" tvg-name="Fiorentina vs Lazio" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125604_de560c79.png" group-title="BÓNG ĐÁ",21:00 02/01 ⚽ Fiorentina vs Lazio (BLV Chuối Minh HD1)
+#EXTINF:-1 tvg-id="1550251" tvg-name="Fiorentina vs Lazio" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125604_de560c79.png" group-title="BÓNG ĐÁ",21:00 02/01 ⚽ 🔥 Fiorentina vs Lazio (BLV Chuối Minh HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoiminh/playlist.m3u8
-#EXTINF:-1 tvg-id="1550251" tvg-name="Fiorentina vs Lazio" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125604_de560c79.png" group-title="BÓNG ĐÁ",21:00 02/01 ⚽ Fiorentina vs Lazio (BLV Chuối Minh HD2)
+#EXTINF:-1 tvg-id="1550251" tvg-name="Fiorentina vs Lazio" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125604_de560c79.png" group-title="BÓNG ĐÁ",21:00 02/01 ⚽ 🔥 Fiorentina vs Lazio (BLV Chuối Minh HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoiminhhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1550251" tvg-name="Fiorentina vs Lazio" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125604_de560c79.png" group-title="BÓNG ĐÁ",21:00 02/01 ⚽ Fiorentina vs Lazio (BLV Chuối Minh FHD)
+#EXTINF:-1 tvg-id="1550251" tvg-name="Fiorentina vs Lazio" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125604_de560c79.png" group-title="BÓNG ĐÁ",21:00 02/01 ⚽ 🔥 Fiorentina vs Lazio (BLV Chuối Minh FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoiminhhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557547" tvg-name="Arsenal vs Ipswich" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png" group-title="BÓNG ĐÁ",22:00 02/01 ⚽ Arsenal vs Ipswich (BLV Chuối Kem HD1)
+#EXTINF:-1 tvg-id="1557547" tvg-name="Arsenal vs Ipswich" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png" group-title="BÓNG ĐÁ",22:00 02/01 ⚽ 🔥 Arsenal vs Ipswich (BLV Chuối Kem HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8
-#EXTINF:-1 tvg-id="1557547" tvg-name="Arsenal vs Ipswich" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png" group-title="BÓNG ĐÁ",22:00 02/01 ⚽ Arsenal vs Ipswich (BLV Chuối Kem HD2)
+#EXTINF:-1 tvg-id="1557547" tvg-name="Arsenal vs Ipswich" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png" group-title="BÓNG ĐÁ",22:00 02/01 ⚽ 🔥 Arsenal vs Ipswich (BLV Chuối Kem HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557547" tvg-name="Arsenal vs Ipswich" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png" group-title="BÓNG ĐÁ",22:00 02/01 ⚽ Arsenal vs Ipswich (BLV Chuối Kem FHD)
+#EXTINF:-1 tvg-id="1557547" tvg-name="Arsenal vs Ipswich" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125547_ba273b85.png" group-title="BÓNG ĐÁ",22:00 02/01 ⚽ 🔥 Arsenal vs Ipswich (BLV Chuối Kem FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557553" tvg-name="Liverpool vs Coventry" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png" group-title="BÓNG ĐÁ",22:00 02/01 ⚽ Liverpool vs Coventry (BLV Chuối Lửa HD1)
+#EXTINF:-1 tvg-id="1557553" tvg-name="Liverpool vs Coventry" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png" group-title="BÓNG ĐÁ",22:00 02/01 ⚽ 🔥 Liverpool vs Coventry (BLV Chuối Lửa HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1557553" tvg-name="Liverpool vs Coventry" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png" group-title="BÓNG ĐÁ",22:00 02/01 ⚽ Liverpool vs Coventry (BLV Chuối Lửa HD2)
+#EXTINF:-1 tvg-id="1557553" tvg-name="Liverpool vs Coventry" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png" group-title="BÓNG ĐÁ",22:00 02/01 ⚽ 🔥 Liverpool vs Coventry (BLV Chuối Lửa HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8
-#EXTINF:-1 tvg-id="1557553" tvg-name="Liverpool vs Coventry" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png" group-title="BÓNG ĐÁ",22:00 02/01 ⚽ Liverpool vs Coventry (BLV Chuối Lửa FHD)
+#EXTINF:-1 tvg-id="1557553" tvg-name="Liverpool vs Coventry" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png" group-title="BÓNG ĐÁ",22:00 02/01 ⚽ 🔥 Liverpool vs Coventry (BLV Chuối Lửa FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557555" tvg-name="Nottingham Forest vs Fulham" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_9c96cd68.png" group-title="BÓNG ĐÁ",22:00 02/01 ⚽ Nottingham Forest vs Fulham (BLV Chuối Chao HD1)
+#EXTINF:-1 tvg-id="1557555" tvg-name="Nottingham Forest vs Fulham" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_9c96cd68.png" group-title="BÓNG ĐÁ",22:00 02/01 ⚽ 🔥 Nottingham Forest vs Fulham (BLV Chuối Chao HD1)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8
-#EXTINF:-1 tvg-id="1557555" tvg-name="Nottingham Forest vs Fulham" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_9c96cd68.png" group-title="BÓNG ĐÁ",22:00 02/01 ⚽ Nottingham Forest vs Fulham (BLV Chuối Chao HD2)
+#EXTINF:-1 tvg-id="1557555" tvg-name="Nottingham Forest vs Fulham" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_9c96cd68.png" group-title="BÓNG ĐÁ",22:00 02/01 ⚽ 🔥 Nottingham Forest vs Fulham (BLV Chuối Chao HD2)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8
-#EXTINF:-1 tvg-id="1557555" tvg-name="Nottingham Forest vs Fulham" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_9c96cd68.png" group-title="BÓNG ĐÁ",22:00 02/01 ⚽ Nottingham Forest vs Fulham (BLV Chuối Chao FHD)
+#EXTINF:-1 tvg-id="1557555" tvg-name="Nottingham Forest vs Fulham" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_9c96cd68.png" group-title="BÓNG ĐÁ",22:00 02/01 ⚽ 🔥 Nottingham Forest vs Fulham (BLV Chuối Chao FHD)
 #EXTVLCOPT:http-referrer=https://ctv12.nguoithotv.org/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
 https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8
